@@ -1,0 +1,16 @@
+schemaVersion: loj/v1alpha3
+law:
+  id: d29fegjvfh
+  title: 元号法
+  type: act
+  number: 法律第四十三号
+  promulgatedAt: '1979-06-12'
+  language: ja
+supplements:
+- key: original
+  title: 附　則
+documents:
+- path: main.md
+  parent: main
+- path: supplement.md
+  parent: supplement/original

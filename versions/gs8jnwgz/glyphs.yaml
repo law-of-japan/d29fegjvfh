@@ -1,0 +1,71 @@
+schemaVersion: loj-glyphs/v1alpha2
+revision: gs8jnwgz
+notes:
+- id: g1
+  node: d29fegjvfh/main/paragraph/1
+  offset: 0
+  recorded: １
+  kind: ambiguous
+  candidates:
+  - １
+  - '1'
+  basis: provisional
+  evidence:
+  - source: kanpo
+    locator: 2頁 本則第一項の表示番号
+  - source: egov-law
+    locator: 本則第一項の項番号
+  verification:
+    state: unverified
+    reason: 縦書きの印刷からは項の表示番号の字幅（全角・半角）を決められないため、下書きの資料（e-Gov法令APIの本文）の全角の字を仮に置いた
+- id: g2
+  node: d29fegjvfh/main/paragraph/2
+  offset: 0
+  recorded: ２
+  kind: ambiguous
+  candidates:
+  - ２
+  - '2'
+  basis: provisional
+  evidence:
+  - source: kanpo
+    locator: 2頁 本則第二項の表示番号
+  - source: egov-law
+    locator: 本則第二項の項番号
+  verification:
+    state: unverified
+    reason: 縦書きの印刷からは項の表示番号の字幅（全角・半角）を決められないため、下書きの資料（e-Gov法令APIの本文）の全角の字を仮に置いた
+- id: g3
+  node: d29fegjvfh/supplement/original/paragraph/1
+  offset: 0
+  recorded: １
+  kind: ambiguous
+  candidates:
+  - １
+  - '1'
+  basis: provisional
+  evidence:
+  - source: kanpo
+    locator: 2頁 附則第一項の表示番号
+  - source: egov-law
+    locator: 附則第一項の項番号
+  verification:
+    state: unverified
+    reason: 縦書きの印刷からは項の表示番号の字幅（全角・半角）を決められないため、下書きの資料（e-Gov法令APIの本文）の全角の字を仮に置いた
+- id: g4
+  node: d29fegjvfh/supplement/original/paragraph/2
+  offset: 0
+  recorded: ２
+  kind: ambiguous
+  candidates:
+  - ２
+  - '2'
+  basis: provisional
+  evidence:
+  - source: kanpo
+    locator: 2頁 附則第二項の表示番号
+  - source: egov-law
+    locator: 附則第二項の項番号
+  verification:
+    state: unverified
+    reason: 縦書きの印刷からは項の表示番号の字幅（全角・半角）を決められないため、下書きの資料（e-Gov法令APIの本文）の全角の字を仮に置いた

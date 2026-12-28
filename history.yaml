@@ -1,0 +1,57 @@
+schemaVersion: loj-history/v1alpha1
+record:
+  id: d29fegjvfh
+  label: 元号法（昭和五十四年法律第四十三号）
+sources:
+- id: kanpo
+  kind: promulgation
+  title: 官報 第15718号 昭和54年6月12日 2頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月28日に印刷）
+  glyphPreservation: preserved
+  fixed: sha256:393f2fdb3867de2a4d2d841507a81644c5b9dd9649285f523b89477cb588b74e application/pdf 3頁目
+- id: egov-law
+  kind: egov
+  title: e-Gov法令API v2 法令本文 354AC0000000043（2026年12月28日取得。項の表示番号の字幅の下書きにだけ使う）
+  uri: https://laws.e-gov.go.jp/api/2/law_data/354AC0000000043
+  fixed: docs/sources/egov-law-data-354AC0000000043-2026-12-28.json SHA-256 ed8f11deaa3f16a1dc7fb12f26eee8acd5f916ebef883d0c2af0476e13d0e90b
+relations: []
+revisions:
+- id: gs8jnwgz
+  label: 制定時
+  origin: enactment
+  effective:
+    state: derived
+    raw: この法律は、公布の日から施行する。
+    rule: 公布の日から
+    calc:
+      op: sameDay
+    base:
+      state: date
+      value: '1979-06-12'
+      raw: 昭和五十四年六月十二日
+      precision: day
+      evidence:
+      - source: kanpo
+        locator: 2頁 公布文の日付、欄外の発行日
+      verification:
+        state: confirmed
+    value: '1979-06-12'
+    evidence:
+    - source: kanpo
+      locator: 2頁 附則第一項
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo
+      locator: 2頁 法律第四十三号（題名から附則まで）
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は調査していない
+    glyphNotes: versions/gs8jnwgz/glyphs.yaml
+  status: active
+coverage:
+  state: unconfirmed
